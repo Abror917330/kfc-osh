@@ -3,24 +3,32 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --kfc-red: #E4002B;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-kfc: var(--kfc-red);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #0f0f0f;
+    --foreground: #ffffff;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', sans-serif;
+  /* Zamonaviyroq ko'rinish uchun */
+  -webkit-tap-highlight-color: transparent;
+  /* Mobil uchun qulay */
+}
+
+/* Tugmalar uchun chiroyli animatsiya */
+.active-scale:active {
+  transform: scale(0.95);
 }
